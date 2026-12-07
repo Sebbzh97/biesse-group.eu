@@ -72,7 +72,10 @@ export function middleware(request: NextRequest) {
 }
 
 export const config = {
-  /* Esclude le route API (globali, non localizzate), gli asset di Next
-     e qualsiasi file con estensione (immagini, pdf, sitemap.xml, robots.txt). */
-  matcher: ['/((?!api|_next/static|_next/image|.*\\..*).*)'],
+  /* Esclude le pagine già localizzate (/it, /en: il middleware le lasciava
+     passare invariate, ma ogni visita consumava CPU), le route API, gli asset
+     di Next e qualsiasi file con estensione (immagini, pdf, sitemap.xml, robots.txt).
+     I prefissi sono scritti a mano perché Next richiede un matcher statico:
+     aggiungendo una lingua in LANGS va aggiunta anche qui. */
+  matcher: ['/((?!(?:it|en)(?:/|$)|api|_next/static|_next/image|.*\\..*).*)'],
 };

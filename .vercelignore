@@ -1,0 +1,3 @@
+# Documenti interni e artefatti non necessari alla build
+/data/
+*.tsbuildinfo

@@ -19,6 +19,10 @@ export const viewport = {
   themeColor: '#002A52',
 };
 
+/* Esistono solo le lingue qui sopra: qualsiasi altro primo segmento
+   (es. /wp-login.php) riceve il 404 senza eseguire un render a richiesta. */
+export const dynamicParams = false;
+
 type LocaleParams = { params: Promise<{ locale: string }> };
 
 export async function generateMetadata({ params }: LocaleParams): Promise<Metadata> {
