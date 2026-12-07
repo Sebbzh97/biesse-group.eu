@@ -1,0 +1,18 @@
+<svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Biesse Group logomark">
+  
+  <circle cx="24" cy="24" r="24" fill="#1B3A78"></circle>
+  
+  <rect x="21.5" y="3" width="5" height="9" rx="2.5" fill="#F59500"></rect>
+  <rect x="21.5" y="36" width="5" height="9" rx="2.5" fill="#F59500"></rect>
+  <rect x="3" y="21.5" width="9" height="5" rx="2.5" fill="#F59500"></rect>
+  <rect x="36" y="21.5" width="9" height="5" rx="2.5" fill="#F59500"></rect>
+  
+  <rect x="32.5" y="6.5" width="4" height="7.5" rx="2" fill="#F59500" transform="rotate(45 34.5 10.25)"></rect>
+  <rect x="11.5" y="6.5" width="4" height="7.5" rx="2" fill="#F59500" transform="rotate(-45 13.5 10.25)"></rect>
+  <rect x="32.5" y="34" width="4" height="7.5" rx="2" fill="#F59500" transform="rotate(-45 34.5 37.75)"></rect>
+  <rect x="11.5" y="34" width="4" height="7.5" rx="2" fill="#F59500" transform="rotate(45 13.5 37.75)"></rect>
+  
+  <circle cx="24" cy="24" r="11" fill="#F59500"></circle>
+  <circle cx="24" cy="24" r="7" fill="#1B3A78"></circle>
+  <circle cx="24" cy="24" r="3.5" fill="#F59500"></circle>
+</svg>

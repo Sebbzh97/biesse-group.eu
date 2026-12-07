@@ -1,0 +1,159 @@
+/* ============================================================
+   Biesse Design System — Color Tokens
+   Uso reale nell'UI kit biesse-group.eu:
+   PRIMARY  = Azzurro Biesse #00a2e9 (logo, nav active, link, accent H1)
+   DARK BG  = Deep Navy #002A52 (hero) / #001E3C (footer, headings su chiaro)
+   SECONDARY= Lime #83ca13 (frecce nav, label statistiche)
+   RESERVED = Forest #06532f (ESG/Sostenibilità) · Orange #fe5b10 (IR highlight)
+              — definiti nei token ma NON ancora applicati nell'UI.
+   ============================================================ */
+
+:root {
+
+  /* ── Forest Green — Brand Primary ───────────────────────── */
+  /* --headings-color / --footer-background del sito originale */
+  --color-forest-950: #021D10;
+  --color-forest-900: #042C18;
+  --color-forest-800: #053A22;
+  --color-forest-700: #06532f;  /* ← colore brand ufficiale */
+  --color-forest-600: #0A7A44;
+  --color-forest-500: #0EA05A;
+  --color-forest-400: #2EBF7A;
+  --color-forest-300: #70D4A2;
+  --color-forest-200: #AAE8CA;
+  --color-forest-100: #D8F5E8;
+  --color-forest-50:  #F0FAF5;
+
+  /* ── Lime Green — Brand Accent ───────────────────────────── */
+  /* --primary-color del sito originale */
+  --color-lime-800: #3D6000;
+  --color-lime-700: #558500;
+  --color-lime-600: #6AA000;
+  --color-lime-500: #7EBD00;
+  --color-lime-400: #83ca13;  /* ← colore accent ufficiale */
+  --color-lime-300: #9ED840;
+  --color-lime-200: #C2EA8A;
+  --color-lime-100: #E2F5C0;
+  --color-lime-50:  #F4FBE8;
+
+  /* ── Orange — Brand Highlight ────────────────────────────── */
+  /* --secondary-color del sito originale */
+  --color-orange-700: #B83500;
+  --color-orange-600: #D94A00;
+  --color-orange-500: #fe5b10;  /* ← colore secondario ufficiale */
+  --color-orange-400: #FF7C3D;
+  --color-orange-300: #FFA07A;
+  --color-orange-200: #FFD0B8;
+  --color-orange-100: #FFE8DC;
+  --color-orange-50:  #FFF5F0;
+
+  /* ── Azzurro Biesse — colore istituzionale del LOGO ────── */
+  /* Estratto direttamente dal monogramma "S" e dal testo "GROUP" */
+  --color-azure-900: #005A8A;
+  --color-azure-800: #0075B0;
+  --color-azure-700: #0090CC;
+  --color-azure-600: #00a2e9;   /* ← Azzurro Biesse ufficiale (logo mark + GROUP) */
+  --color-azure-500: #29B5F0;
+  --color-azure-400: #60CAF4;
+  --color-azure-300: #96DCF7;
+  --color-azure-200: #C2ECFB;
+  --color-azure-100: #E0F5FD;
+  --color-azure-50:  #F0FAFF;
+
+  /* Alias istituzionale del logo */
+  --color-biesse-azure: var(--color-azure-600);   /* #00a2e9 — PRIMARY istituzionale */
+  --color-biesse-black: #000000;                  /* scritta BIESSE su chiaro */
+  --color-biesse-white: #ffffff;                  /* testo su sfondi scuri */
+
+  /* ── Deep Navy — sfondo istituzionale derivato dall'azure ── */
+  --color-deep-navy-950: #000D1A;
+  --color-deep-navy-900: #001428;
+  --color-deep-navy-800: #001E3C;   /* footer bg */
+  --color-deep-navy-700: #002A52;   /* hero bg */
+  --color-deep-navy-600: #003A6E;
+  --color-deep-navy-500: #004E8C;
+
+  /* ── Semantic — aggiornati: azure come PRIMARY ──────────── */
+  --color-primary:       var(--color-azure-600);    /* #00a2e9 — Azzurro Biesse */
+  --color-primary-dark:  var(--color-azure-900);
+  --color-primary-dim:   var(--color-azure-700);
+  --color-primary-bg:    var(--color-azure-50);
+  --color-accent:        var(--color-lime-400);     /* #83ca13 — accento energia */
+  --color-accent-dark:   var(--color-lime-700);
+  --color-accent-bg:     var(--color-lime-50);
+  --color-highlight:     var(--color-orange-500);   /* #fe5b10 — highlight sparingly */
+  --color-highlight-bg:  var(--color-orange-100);
+  --color-success:       var(--color-forest-600);
+  --color-success-bg:    var(--color-forest-100);
+
+  --surface-bg:           #ffffff;                      /* sezioni chiare standard */
+  --surface-raised:       var(--color-azure-50);
+  --surface-tint:         #F5F9F6;                       /* sezione "Cosa Facciamo" — tono verde leggerissimo */
+  --surface-dark:         var(--color-deep-navy-700);   /* hero — #002A52 */
+  --surface-dark-footer:  var(--color-deep-navy-800);   /* footer — #001E3C */
+
+  --text-heading:   var(--color-deep-navy-800);          /* H2/H3 su chiaro — #001E3C */
+  --text-primary:   #1A1A1A;                             /* body */
+  --text-secondary: #3A3A3A;                             /* body secondario */
+  --text-tertiary:  #666666;                             /* testi terziari (#555/#666/#888) */
+  --text-inverse:   #ffffff;                             /* testo su sfondi scuri */
+  --text-accent:    var(--color-azure-600);              /* link / accenti — Azzurro Biesse */
+
+  --border-subtle:  #E8E8E8;                             /* dividers su chiaro */
+  --border-tint:    #D8E8DE;                             /* dividers sezione "Cosa Facciamo" */
+  --border-default: #DCDCDC;
+  --border-strong:  #B8B8B8;
+  --border-on-dark: rgba(255, 255, 255, 0.10);           /* dividers su scuro (.06–.12) */
+
+  /* ── Navy — mantenuto per retrocompatibilità componenti ─── */
+  --color-navy-950: #070E1D;
+  --color-navy-900: #0F2040;
+  --color-navy-800: #162D5C;
+  --color-navy-700: #1B3A78;
+  --color-navy-600: #2149A0;
+  --color-navy-500: #3A65C4;
+  --color-navy-400: #6689D8;
+  --color-navy-300: #A3BBE8;
+  --color-navy-200: #D1DCEF;
+  --color-navy-100: #EBF1F9;
+  --color-navy-50:  #F5F8FC;
+
+  /* ── Solar Gold — Energia & Vitalità ───────────────────── */
+  --color-solar-900: #7A4200;
+  --color-solar-800: #B05E00;
+  --color-solar-700: #D97800;
+  --color-solar-600: #F59500;   /* primary accent */
+  --color-solar-500: #FFB020;
+  --color-solar-400: #FFCA60;
+  --color-solar-300: #FFE0A0;
+  --color-solar-200: #FFEFC8;
+  --color-solar-100: #FFF7E8;
+  --color-solar-50:  #FFFCF5;
+
+  /* ── Renewable Green — Rinnovabilità & Crescita ─────────── */
+  --color-green-900: #064E2E;
+  --color-green-800: #0D7A47;
+  --color-green-700: #10A060;   /* success */
+  --color-green-600: #14C078;
+  --color-green-500: #2ED38F;
+  --color-green-400: #6FEBA0;
+  --color-green-300: #A8F5C8;
+  --color-green-200: #D5FAE8;
+  --color-green-100: #EDFDF4;
+  --color-green-50:  #F6FEF9;
+
+  /* ── Neutral Gray ────────────────────────────────────────── */
+  --color-gray-950: #0A0E18;
+  --color-gray-900: #14192A;
+  --color-gray-800: #222838;
+  --color-gray-700: #374054;
+  --color-gray-600: #505B72;
+  --color-gray-500: #6E7A92;
+  --color-gray-400: #8F9AB0;
+  --color-gray-300: #B5BCC8;
+  --color-gray-200: #D5D9E0;
+  --color-gray-100: #EAECF0;
+  --color-gray-50:  #F5F6F8;
+  --color-white:    #FFFFFF;
+
+}

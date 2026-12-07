@@ -1,0 +1,25 @@
+{
+  "name": "@biesse/ds",
+  "version": "0.1.0",
+  "description": "Biesse Group Design System — istituzionale navy + solar/lime/orange accents, Neue Haas Grotesk type, React components.",
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./styles.css": "./src/styles/index.css",
+    "./components/*": "./src/components/*.jsx"
+  },
+  "files": [
+    "src"
+  ],
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  }
+}
